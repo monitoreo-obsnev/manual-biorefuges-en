@@ -2,6 +2,7 @@ intro
 interfaz
 idiomas
 area-estudio
+biorefuges
 draw-your-region-of-interest-roi-region-of-interest
 using-a-public-or-personal-asset
 access-the-upload-tool
@@ -19,6 +20,7 @@ organic-carbon-primary-production
 ndvi-normalized-difference-vegetation-index
 evi-enhanced-vegetation-index
 chl-a-chlorophyll-a-concentration
+models
 radiation-balance
 alb-albedo
 water-balance

@@ -1,6 +1,6 @@
 --- 
-title: "MonitorEO-OBSNEV user manual"
-author: "Cazorla, P.B., Guerrero, P., Alcaraz-Segura, D., Navarro, C., Bello, T., Postma, T., Zamora, R., Martínez-López, J."
+title: "MonitorEO-OBSNEV Bio-Refuges user manual"
+author: "Sierra Nevada Global Change Observatory (OBSNEV"
 date: "`r Sys.Date()`"
 site: bookdown::bookdown_site
 output: bookdown::gitbook
@@ -14,15 +14,13 @@ description: "User manual of the MonitorEO-OBSNEV tool"
 
 # Introduction {#intro}
 
-[MonitorEO-OBSNEV](https://sl.ugr.es/monitoreoobsnev) is a tool for analyzing satellite remote sensing–derived variables, based on Google Earth Engine, developed by the Sierra Nevada Global Change Observatory (University of Granada).
+[MonitorEO-OBSNEV BioRefuges](https://ee-ugr-default-project.projects.earthengine.app/view/biorefuges) is a tool for analyzing satellite remote sensing–derived variables, based on Google Earth Engine, developed by the Sierra Nevada Global Change Observatory (University of Granada).
 
 This user manual provides a comprehensive guide to the use of MonitorEO-OBSNEV, including a description of its functionalities, interface navigation, parameter selection, and results visualization.
 
-This project has been developed within the framework of the work carried out by the Sierra Nevada Global Change Observatory, University of Granada, through the following projects:
+This project has been developed within the framework of the work carried out by the Sierra Nevada Global Change Observatory, University of Granada, through the following project:
 
-- **EVEREST (PID2023-151939OB-I00)**, funded by the Ministry of Science, Innovation and Universities (MICIU) / State Research Agency (AEI) 10.13039/501100011033, and co-funded by the European Regional Development Fund (ERDF – European Union).
-
-- **“Earth observations for the characterisation and monitoring of ecosystem functioning in Sierra Nevada (Spain)” (C-EXP-074-UGR23)**, co-funded by the ERDF 2014–2020 Program and the Regional Ministry of Economy, Knowledge, Enterprises and Universities of the Government of Andalusia.
+- **Biogenic Refuges as modulators of Climate Change in mountain ecosystems (Mountain BIOREFUGES) TED2021-130888B-I00**, funded by MCIN/AEI/10.13039/501100011033 and by the European Union NextGenerationEU/PRTR
 
 
-![](assets/logo_monitoreoobsnev.png){width=650px}
+![](assets/logo-biorefuges.png){width=850px}

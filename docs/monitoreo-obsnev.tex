@@ -78,14 +78,14 @@
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
 \hypersetup{
-  pdftitle={MonitorEO-OBSNEV user manual},
-  pdfauthor={Cazorla, P.B., Guerrero, P., Alcaraz-Segura, D., Navarro, C., Bello, T., Postma, T., Zamora, R., Martínez-López, J.},
+  pdftitle={MonitorEO-OBSNEV Bio-Refuges user manual},
+  pdfauthor={Sierra Nevada Global Change Observatory (OBSNEV},
   hidelinks,
   pdfcreator={LaTeX via pandoc}}
 
-\title{MonitorEO-OBSNEV user manual}
-\author{Cazorla, P.B., Guerrero, P., Alcaraz-Segura, D., Navarro, C., Bello, T., Postma, T., Zamora, R., Martínez-López, J.}
-\date{2025-12-03}
+\title{MonitorEO-OBSNEV Bio-Refuges user manual}
+\author{Sierra Nevada Global Change Observatory (OBSNEV}
+\date{2025-12-11}
 
 \begin{document}
 \maketitle
@@ -96,20 +96,19 @@
 }
 \chapter{Introduction}\label{intro}
 
-\href{https://sl.ugr.es/monitoreoobsnev}{MonitorEO-OBSNEV} is a tool for analyzing satellite remote sensing--derived variables, based on Google Earth Engine, developed by the Sierra Nevada Global Change Observatory (University of Granada).
+\href{https://ee-ugr-default-project.projects.earthengine.app/view/biorefuges}{MonitorEO-OBSNEV BioRefuges} is a tool for analyzing satellite remote sensing--derived variables, based on Google Earth Engine, developed by the Sierra Nevada Global Change Observatory (University of Granada).
 
 This user manual provides a comprehensive guide to the use of MonitorEO-OBSNEV, including a description of its functionalities, interface navigation, parameter selection, and results visualization.
 
-This project has been developed within the framework of the work carried out by the Sierra Nevada Global Change Observatory, University of Granada, through the following projects:
+This project has been developed within the framework of the work carried out by the Sierra Nevada Global Change Observatory, University of Granada, through the following project:
 
 \begin{itemize}
+\tightlist
 \item
-  \textbf{EVEREST (PID2023-151939OB-I00)}, funded by the Ministry of Science, Innovation and Universities (MICIU) / State Research Agency (AEI) 10.13039/501100011033, and co-funded by the European Regional Development Fund (ERDF -- European Union).
-\item
-  \textbf{``Earth observations for the characterisation and monitoring of ecosystem functioning in Sierra Nevada (Spain)'' (C-EXP-074-UGR23)}, co-funded by the ERDF 2014--2020 Program and the Regional Ministry of Economy, Knowledge, Enterprises and Universities of the Government of Andalusia.
+  \textbf{Biogenic Refuges as modulators of Climate Change in mountain ecosystems (Mountain BIOREFUGES) TED2021-130888B-I00}, funded by MCIN/AEI/10.13039/501100011033 and by the European Union NextGenerationEU/PRTR
 \end{itemize}
 
-\includegraphics[width=6.77083in,height=\textheight,keepaspectratio]{assets/logo_monitoreoobsnev.png}
+\includegraphics[width=8.85417in,height=\textheight,keepaspectratio]{assets/logo-biorefuges.png}
 
 \chapter{MonitorEO-OBSNEV Interface}\label{interfaz}
 
@@ -149,6 +148,10 @@ MonitorEO-OBSNEV integrates satellite data collections, geospatial analysis tool
 In this section you can define the \textbf{Region of Interest (ROI)} on which the analysis will be carried out. Several options are available for selecting or uploading your study area. By default, the tool is set to draw custom polygons. To change the type of geometry (for example, to point or rectangle), go to the drawing options menu before defining the region of interest.
 
 \pandocbounded{\includegraphics[keepaspectratio]{assets/ROI.png}}
+
+\section{\texorpdfstring{🌱 \textbf{BioRefuges}}{🌱 BioRefuges}}\label{biorefuges}
+
+You can select one of the Sierra Nevada basin areas, which are the study areas for the BioRefuges project.
 
 \section{\texorpdfstring{\textbf{🖊️ Draw your Region of Interest (ROI -- Region of Interest)}}{🖊️ Draw your Region of Interest (ROI -- Region of Interest)}}\label{draw-your-region-of-interest-roi-region-of-interest}
 
@@ -392,6 +395,20 @@ Units: unitless.
 The chlorophyll-a index is used to estimate the concentration of chlorophyll-a in water bodies such as oceans, lakes, and rivers. Chlorophyll-a is the main photosynthetic pigment present in phytoplankton, so its concentration serves as an indirect indicator of algal biomass and primary productivity in aquatic ecosystems. It is a key indicator for assessing water quality and the health of aquatic ecosystems (Gitelson et al., 1993; IOCCG, 2000).
 
 Units: mg m⁻³.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{\texorpdfstring{\textbf{📊 Models}}{📊 Models}}\label{models}
+
+\subsection{\texorpdfstring{\textbf{Pasture Model}\\
+}{Pasture Model }}\label{pasture-model}
+
+The pasture production model integrated into the application estimates the Available Metabolic Energy (AME) in Andalusia based on environmental and vegetation information. To do this, it delimits bioclimatic zones according to Rivas-Martínez criteria, applies Passera Sassi equations (1999) based on grass type and climatic conditions, and incorporates vegetation cover and precipitation layers. In addition, a similarity measure (Mahalanobis distance) is used to restrict the result to areas with environmental characteristics equivalent to the original calibration sites. The final product is an AME map representing the potential for forage resources in the region with different confidence levels.
+
+\subsection{\texorpdfstring{\textbf{Temperature model}\\
+}{Temperature model }}\label{temperature-model}
+
+The temperature prediction model combines data from the TOMST TMS4 sensors at the Sierra Nevada Global Change Observatory, which continuously measure soil temperature at three depths (−8 cm, 2 cm and 15 cm), with satellite images from Sentinel-2 and Landsat 8/9. For each sensor, the satellite pixel corresponding to the time of the data is taken, and terrain variables such as altitude, slope and orientation are also integrated. With this information, the application trains Random Forest regression models, capable of relating satellite observations to actual conditions measured in the field. The result is continuous soil temperature maps for each depth, which allow microclimatic variability to be visualised and analysed in areas without direct instrumentation.
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 

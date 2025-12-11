@@ -6,6 +6,10 @@ In this section you can define the **Region of Interest (ROI)** on which the ana
 
 ![](assets/ROI.png)
 
+## 🌱 **BioRefuges**
+
+You can select one of the Sierra Nevada basin areas, which are the study areas for the BioRefuges project.
+
 ## **🖊️ Draw your Region of Interest (ROI – Region of Interest)**
 
 You can manually draw regions using this option. When you draw a region (point, line, or polygon), it is stored as a Geometry object that will appear as a layer in the upper left part of the map.

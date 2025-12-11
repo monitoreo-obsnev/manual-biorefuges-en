@@ -55,6 +55,18 @@ Units: mg m⁻³.
 
 ---
 
+## **📊 Models**
+
+### **Pasture Model** \
+
+The pasture production model integrated into the application estimates the Available Metabolic Energy (AME) in Andalusia based on environmental and vegetation information. To do this, it delimits bioclimatic zones according to Rivas-Martínez criteria, applies Passera Sassi equations (1999) based on grass type and climatic conditions, and incorporates vegetation cover and precipitation layers. In addition, a similarity measure (Mahalanobis distance) is used to restrict the result to areas with environmental characteristics equivalent to the original calibration sites. The final product is an AME map representing the potential for forage resources in the region with different confidence levels.
+
+### **Temperature model** \
+
+The temperature prediction model combines data from the TOMST TMS4 sensors at the Sierra Nevada Global Change Observatory, which continuously measure soil temperature at three depths (−8 cm, 2 cm and 15 cm), with satellite images from Sentinel-2 and Landsat 8/9. For each sensor, the satellite pixel corresponding to the time of the data is taken, and terrain variables such as altitude, slope and orientation are also integrated. With this information, the application trains Random Forest regression models, capable of relating satellite observations to actual conditions measured in the field. The result is continuous soil temperature maps for each depth, which allow microclimatic variability to be visualised and analysed in areas without direct instrumentation.
+
+---
+
 ## **🌞 Radiation Balance**
 
 ### **ALB** – Albedo
